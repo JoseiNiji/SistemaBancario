@@ -1,0 +1,35 @@
+[
+  {
+    "Identificacion": "1754221169",
+    "Nombre": "Leo",
+    "Apellido": "Cajas",
+    "Correo": "leo@gmail.com",
+    "Telefono": "0988944300",
+    "Direccion": "Quito",
+    "FechaRegistro": "2026-06-25T20:34:26.1753236-05:00",
+    "Rol": "Administrador",
+    "NombreCompleto": "Leo Cajas"
+  },
+  {
+    "Identificacion": "1754221168",
+    "Nombre": "Luis",
+    "Apellido": "Lopez",
+    "Correo": "luis@gmail.com",
+    "Telefono": "0988944301",
+    "Direccion": "Manabi",
+    "FechaRegistro": "2026-06-25T20:43:28.1850125-05:00",
+    "Rol": "Cliente",
+    "NombreCompleto": "Luis Lopez"
+  },
+  {
+    "Identificacion": "1234567890",
+    "Nombre": "Cliente",
+    "Apellido": "Primero",
+    "Correo": "cliente@gmail.com",
+    "Telefono": "0987654321",
+    "Direccion": "Quito",
+    "FechaRegistro": "2026-07-11T23:17:45.3374762-05:00",
+    "Rol": "Cliente",
+    "NombreCompleto": "Cliente Primero"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "TipoCuenta": "Corriente",
+    "SobregiroPermitido": 500,
+    "NumeroCuenta": "22202606237685",
+    "IdentificacionCliente": "1234567890",
+    "Saldo": -162.22,
+    "FechaCreacion": "2026-06-23T20:14:45.5400204-05:00",
+    "EstaBloqueada": false
+  },
+  {
+    "TipoCuenta": "Corriente",
+    "SobregiroPermitido": 500,
+    "NumeroCuenta": "22202606258564",
+    "IdentificacionCliente": "1234567890",
+    "Saldo": 0,
+    "FechaCreacion": "2026-06-25T18:57:31.249431-05:00",
+    "EstaBloqueada": false
+  },
+  {
+    "TipoCuenta": "Corriente",
+    "SobregiroPermitido": 500,
+    "NumeroCuenta": "22202606252405",
+    "IdentificacionCliente": "1234567890",
+    "Saldo": 0,
+    "FechaCreacion": "2026-06-25T18:57:39.2231594-05:00",
+    "EstaBloqueada": false
+  },
+  {
+    "TipoCuenta": "Ahorros",
+    "TasaInteresMensual": 0.03,
+    "NumeroCuenta": "22202606258918",
+    "IdentificacionCliente": "1234567891",
+    "Saldo": 0,
+    "FechaCreacion": "2026-06-25T19:17:29.5769969-05:00",
+    "EstaBloqueada": false
+  },
+  {
+    "TipoCuenta": "Ahorros",
+    "TasaInteresMensual": 0.03,
+    "NumeroCuenta": "22202606252210",
+    "IdentificacionCliente": "1754221168",
+    "Saldo": 10190,
+    "FechaCreacion": "2026-06-25T20:44:08.5705721-05:00",
+    "EstaBloqueada": false
+  },
+  {
+    "TipoCuenta": "Ahorros",
+    "TasaInteresMensual": 0.03,
+    "NumeroCuenta": "22202606251499",
+    "IdentificacionCliente": "1234567890",
+    "Saldo": 0,
+    "FechaCreacion": "2026-06-25T22:06:46.4404248-05:00",
+    "EstaBloqueada": false
+  },
+  {
+    "TipoCuenta": "Corriente",
+    "SobregiroPermitido": 500,
+    "NumeroCuenta": "22202607079710",
+    "IdentificacionCliente": "1754221168",
+    "Saldo": 0,
+    "FechaCreacion": "2026-07-07T11:43:11.5224772-05:00",
+    "EstaBloqueada": false
+  }
+]

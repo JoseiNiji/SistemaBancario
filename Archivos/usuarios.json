@@ -1,0 +1,20 @@
+[
+  {
+    "Username": "leo900",
+    "PasswordHash": "d54146ae624665399b2408e97c4ec98bbe91dfe38ed664ae7b85ffab11bfc287",
+    "Identificacion": "1754221169",
+    "Rol": "Administrador"
+  },
+  {
+    "Username": "luis900",
+    "PasswordHash": "da1a884eec4810ec1f56e203cea5dc661c10b7aa3eddca5d4b1666eb5d57d24d",
+    "Identificacion": "1754221168",
+    "Rol": "Cliente"
+  },
+  {
+    "Username": "cliente1",
+    "PasswordHash": "09a31a7001e261ab1e056182a71d3cf57f582ca9a29cff5eb83be0f0549730a9",
+    "Identificacion": "1234567890",
+    "Rol": "Cliente"
+  }
+]

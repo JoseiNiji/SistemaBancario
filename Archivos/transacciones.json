@@ -1,0 +1,34 @@
+[
+  {
+    "TipoTransaccion": "Deposito",
+    "Id": "BA0607A8",
+    "NumeroCuenta": "22202606237685",
+    "Monto": 32444,
+    "Fecha": "2026-06-25T18:58:05.9421202-05:00",
+    "Descripcion": "Deposito en ventanilla"
+  },
+  {
+    "TipoTransaccion": "Retiro",
+    "Id": "55E13199",
+    "NumeroCuenta": "22202606237685",
+    "Monto": 32444,
+    "Fecha": "2026-06-25T19:00:09.5188711-05:00",
+    "Descripcion": "Retiro en ventanilla (comisi\u00F3n: $162,22)"
+  },
+  {
+    "TipoTransaccion": "Retiro",
+    "Id": "BD4CCA7D",
+    "NumeroCuenta": "22202606252210",
+    "Monto": 10,
+    "Fecha": "2026-06-25T20:45:36.5315751-05:00",
+    "Descripcion": "Retiro en ventanilla (comisi\u00F3n: $0,00)"
+  },
+  {
+    "TipoTransaccion": "Deposito",
+    "Id": "C1835385",
+    "NumeroCuenta": "22202606252210",
+    "Monto": 200,
+    "Fecha": "2026-06-25T20:45:45.2350886-05:00",
+    "Descripcion": "Deposito en ventanilla"
+  }
+]

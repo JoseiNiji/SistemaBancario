@@ -1,0 +1,47 @@
+[
+  {
+    "TipoCredito": "Empresarial",
+    "RazonSocial": "",
+    "Id": "AEE9E8E2",
+    "IdentificacionCliente": "0603234113",
+    "MontoSolicitado": 1000,
+    "PlazoMeses": 12,
+    "TasaInteresAnual": 12,
+    "Estado": "Pendiente",
+    "FechaSolicitud": "2026-06-23T21:39:07.2584758-05:00",
+    "FechaAprobacion": null
+  },
+  {
+    "TipoCredito": "Personal",
+    "Id": "46214E9C",
+    "IdentificacionCliente": "1754221168",
+    "MontoSolicitado": 1000,
+    "PlazoMeses": 666,
+    "TasaInteresAnual": 15,
+    "Estado": "Pendiente",
+    "FechaSolicitud": "2026-06-25T20:44:59.9093586-05:00",
+    "FechaAprobacion": null
+  },
+  {
+    "TipoCredito": "Personal",
+    "Id": "D8068B5B",
+    "IdentificacionCliente": "1754221168",
+    "MontoSolicitado": 1000,
+    "PlazoMeses": 6,
+    "TasaInteresAnual": 15,
+    "Estado": "Pendiente",
+    "FechaSolicitud": "2026-06-25T20:45:15.5863364-05:00",
+    "FechaAprobacion": null
+  },
+  {
+    "TipoCredito": "Personal",
+    "Id": "F8AA7A2A",
+    "IdentificacionCliente": "1754221168",
+    "MontoSolicitado": 9000,
+    "PlazoMeses": 6,
+    "TasaInteresAnual": 15,
+    "Estado": "Pendiente",
+    "FechaSolicitud": "2026-07-07T11:44:52.4809422-05:00",
+    "FechaAprobacion": null
+  }
+]
